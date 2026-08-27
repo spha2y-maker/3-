@@ -1,0 +1,6 @@
+{
+  "name": "2026 글로컬 죽향 역사문화탐방 사전 조사 보고서",
+  "description": "중학교 3학년 국어과 국외역사문화탐방(상하이) 사전 조사 보고서 및 '의(義)' 정신 논술형 수행평가 웹 과제 제출 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
